@@ -61,6 +61,33 @@ Created for Store, Products and sales event
 
 12. Enriching the ontology 
 
+Enriched the ontology using the telemetry data. This entity type adds more domain context and introduces properties for time series data, which reflects live operational information.
+
+ Note
+
+For both static and time series data, you can create properties without binding data and bind data later, or create properties and bind data to them in a single step. 
+
+
+<img width="1249" height="860" alt="image" src="https://github.com/user-attachments/assets/f72517a7-e976-45ca-9242-ace942ff0b8f" />
+
+The properties are added to the Configure page, unbound to any data source.
+
+12.2 Bind static data to properties. 
+
+<img width="1300" height="801" alt="image" src="https://github.com/user-attachments/assets/c7811ffb-ed25-42a4-b2f5-87aa9a71cf51" />
+
+12.3 Bind timeseries data to additional properties 
+
+<img width="1150" height="828" alt="image" src="https://github.com/user-attachments/assets/90041012-2afd-4bdc-9227-40de7e8034bf" />
+
+12.4 Add relationship type 
+
+<img width="1162" height="830" alt="image" src="https://github.com/user-attachments/assets/607633bc-c143-4a08-a7a6-82cdaa11c76f" />
+
+
+13. View the ontology 
+
+
 
 
 
