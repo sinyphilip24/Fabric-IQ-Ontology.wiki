@@ -1,0 +1,68 @@
+1. While creating the schema uncheck the lakehouse schema box.
+
+<img width="704" height="402" alt="image" src="https://github.com/user-attachments/assets/8a12831f-f036-4cb0-9b9a-14e6ce634a1e" />
+
+2. Upload the data in the lakehouse. 
+
+<img width="1324" height="625" alt="image" src="https://github.com/user-attachments/assets/0050c966-b92b-4f32-b9d5-e953dc7ec8d4" />
+
+3. Ingested telemetry data in eventhouse . 
+
+<img width="1311" height="918" alt="image" src="https://github.com/user-attachments/assets/b841d7af-c773-4b20-b12b-a6ad5db839f0" />
+
+4. Create entity types and data bindings
+First, create entity types. Entity types represent types of objects in a business. This step has three entity types: Store, Products, and SaleEvent. After you create the entity types, create their properties by binding source data columns in the IQ_Lakehouse lakehouse tables.
+
+<img width="1300" height="772" alt="image" src="https://github.com/user-attachments/assets/7c7a9cfb-446d-4897-8183-bcd53c843c55" />
+
+5. Observe the sections of the configuration page:
+Entity type key: Identifies the field (or fields) that can be used to uniquely identify each record of ingested data.
+
+Binding selection: Identifies the source table that holds the data for the binding.
+
+Entity type key mapping: Identifies the column(s) in the source data table that map to the entity type key property. You can select string and integer columns from your source data as the entity type key. Together, the columns you select uniquely identify a record.
+
+Properties: Lists the columns from the source data that will be represented as properties on the Store entity type. The Source column side populates automatically with the columns from the dimstore table, and the Property name side lists their corresponding property names on the Store entity type within ontology. For this tutorial, keep the default property names.
+
+6. You see the Configure page of the entity type details. This page surfaces important information about the entity type, including its properties and data bindings. 
+
+<img width="1152" height="825" alt="image" src="https://github.com/user-attachments/assets/38889ac2-e047-4667-9d03-106b71c9a917" />
+
+Created for Store, Products and sales event 
+
+<img width="1156" height="736" alt="image" src="https://github.com/user-attachments/assets/68fd03b5-0be4-4e46-9235-b3d75a128f71" />
+
+7. create relationship types between the entity types to represent contextual connections in your data.
+
+<img width="1150" height="693" alt="image" src="https://github.com/user-attachments/assets/5f03c0d1-43ac-49f1-846c-c59eec34c15b" />
+
+<img width="1149" height="712" alt="image" src="https://github.com/user-attachments/assets/58d0052d-5b1a-464e-9b54-44ad05c32816" />
+
+
+<img width="1157" height="891" alt="image" src="https://github.com/user-attachments/assets/fb8c2a0c-953a-4faa-a9a3-4af0c33ec47e" />
+
+
+8. Configure the relationship
+
+<img width="1079" height="888" alt="image" src="https://github.com/user-attachments/assets/eea9e014-9504-4ad9-8d8f-e21c0ee1ddf3" />
+
+9. Relationship is created 
+
+
+<img width="1094" height="908" alt="image" src="https://github.com/user-attachments/assets/1378916d-f9a5-4673-b457-29abe7ab00df" />
+
+10. Similarly create another relationship 'sold' from Salesevent to Product
+
+<img width="1091" height="942" alt="image" src="https://github.com/user-attachments/assets/e4df2aa4-e659-4ed3-bf21-c1fb7d12f8b1" />
+
+11. 
+
+<img width="1409" height="719" alt="image" src="https://github.com/user-attachments/assets/3850d853-a0a1-452d-8b9e-ef5af492e0f6" />
+
+12. Enriching the ontology 
+
+
+
+
+
+
