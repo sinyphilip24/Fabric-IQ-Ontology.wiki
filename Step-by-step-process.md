@@ -80,7 +80,19 @@ The properties are added to the Configure page, unbound to any data source.
 <img width="1162" height="830" alt="image" src="https://github.com/user-attachments/assets/607633bc-c143-4a08-a7a6-82cdaa11c76f" />
 
 
-13. View the ontology 
+13. Add Metadata and business rules 
+
+<img width="830" height="294" alt="image" src="https://github.com/user-attachments/assets/9ed94c7c-28c5-432d-ba99-e1df85db574e" />
+
+14. Add Entity Metadata
+
+<img width="1102" height="799" alt="image" src="https://github.com/user-attachments/assets/fe90766f-1276-46c7-b36b-620796c34a99" />
+
+
+15. Creating ontology
+
+<img width="1126" height="798" alt="image" src="https://github.com/user-attachments/assets/d5fa8378-3f17-4577-94be-638167a44914" />
+
 
 
 
