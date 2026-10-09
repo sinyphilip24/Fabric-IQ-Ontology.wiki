@@ -1,16 +1,9 @@
 
 
-1. While creating the lakehouse uncheck the lakehouse schema box.
+1. Ingested batch data, telemetry data and report into the lakehouse 
 
-<img width="704" height="402" alt="image" src="https://github.com/user-attachments/assets/8a12831f-f036-4cb0-9b9a-14e6ce634a1e" />
+<img width="911" height="387" alt="image" src="https://github.com/user-attachments/assets/6dd94ff3-7232-42ca-a2ed-f2058114d0a6" />
 
-2. Upload the data in the lakehouse. 
-
-<img width="1324" height="625" alt="image" src="https://github.com/user-attachments/assets/0050c966-b92b-4f32-b9d5-e953dc7ec8d4" />
-
-3. Ingested telemetry data in eventhouse . 
-
-<img width="1311" height="918" alt="image" src="https://github.com/user-attachments/assets/b841d7af-c773-4b20-b12b-a6ad5db839f0" />
 
 4. Create entity types and data bindings
 First, create entity types. Entity types represent types of objects in a business. This step has three entity types: Store, Products, and SaleEvent. After you create the entity types, create their properties by binding source data columns in the IQ_Lakehouse lakehouse tables.
