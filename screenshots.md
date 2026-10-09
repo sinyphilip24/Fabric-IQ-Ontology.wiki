@@ -1,4 +1,6 @@
-1. While creating the schema uncheck the lakehouse schema box.
+
+
+1. While creating the lakehouse uncheck the lakehouse schema box.
 
 <img width="704" height="402" alt="image" src="https://github.com/user-attachments/assets/8a12831f-f036-4cb0-9b9a-14e6ce634a1e" />
 
